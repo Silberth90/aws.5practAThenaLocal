@@ -38,6 +38,7 @@ pacientes_crudo.csv
 La estructura final debe quedar así:
 
 athena/
+
 ├── bronze/
 
 │   └── pacientes_crudo.csv
@@ -56,3 +57,4 @@ notebooks/athena_local_3capas.ipynb
 Abrilo desde el navegador en:
 
 👉 http://localhost:8888
+
