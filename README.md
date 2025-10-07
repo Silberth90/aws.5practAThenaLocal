@@ -39,8 +39,11 @@ La estructura final debe quedar así:
 
 athena/
 ├── bronze/
+
 │   └── pacientes_crudo.csv
+
 ├── silver/
+
 └── gold/
 
 PASO 6 – Crear tu notebook
@@ -51,4 +54,5 @@ notebooks/athena_local_3capas.ipynb
 
 
 Abrilo desde el navegador en:
+
 👉 http://localhost:8888
